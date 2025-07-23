@@ -1,5 +1,5 @@
 {
-  "name": "openapi-react-query",
+  "name": "@jeiea/openapi-react-query",
   "description": "Fast, type-safe @tanstack/react-query client to work with your OpenAPI schema.",
   "version": "0.5.0",
   "author": {
